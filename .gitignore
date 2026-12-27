@@ -1,0 +1,16 @@
+# 金鑰
+.env
+.env.*
+!.env.example
+
+# 簡報與修改版本（可能含公司內容）
+*.pptx
+*.ppt
+!examples/demo.pptx
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
